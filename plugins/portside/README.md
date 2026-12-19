@@ -1,6 +1,8 @@
 # Portside
 
-<img src="preview.png" width="446" alt="Portside tile listing five development ports">
+<p align="center">
+  <img src="preview.png" width="446" alt="Portside tile listing five development ports">
+</p>
 
 > [!IMPORTANT]
 > Portside only works on macOS.
